@@ -1,0 +1,9 @@
+# Core dependencies
+anthropic
+slack-bolt
+fastapi
+uvicorn
+apscheduler
+python-dotenv
+
+# SQLite is part of the Python standard library — no additional install needed
